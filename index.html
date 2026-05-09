@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryan Plumbing Services | Shirley, MA Expert Plumber</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+
+        /* Animated Background CSS */
+        @keyframes animate {
+            0%{ transform: translateY(0) rotate(0deg); opacity: 1; border-radius: 0; }
+            100%{ transform: translateY(-1000px) rotate(720deg); opacity: 0; border-radius: 50%; }
+        }
+
+        .background {
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            top: 0;
+            left: 0;
+            margin: 0;
+            padding: 0;
+            background: #f8fafc;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .background li {
+            position: absolute;
+            display: block;
+            list-style: none;
+            width: 20px;
+            height: 20px;
+            background: rgba(37, 99, 235, 0.1);
+            animation: animate 32s linear infinite;
+            bottom: -160px;
+        }
+
+        /* Nth-Child Logic */
+        .background li:nth-child(0) { left: 62%; width: 156px; height: 156px; animation-delay: 1s; }
+        .background li:nth-child(1) { left: 21%; width: 137px; height: 137px; animation-delay: 2s; }
+        .background li:nth-child(2) { left: 33%; width: 132px; height: 132px; animation-delay: 3s; }
+        .background li:nth-child(3) { left: 50%; width: 120px; height: 120px; animation-delay: 13s; }
+        .background li:nth-child(4) { left: 49%; width: 154px; height: 154px; animation-delay: 9s; }
+        .background li:nth-child(5) { left: 60%; width: 155px; height: 155px; animation-delay: 16s; }
+        .background li:nth-child(6) { left: 12%; width: 128px; height: 128px; animation-delay: 14s; }
+        .background li:nth-child(7) { left: 77%; width: 155px; height: 155px; animation-delay: 6s; }
+        .background li:nth-child(8) { left: 30%; width: 139px; height: 139px; animation-delay: 11s; }
+        .background li:nth-child(9) { left: 87%; width: 120px; height: 120px; animation-delay: 6s; }
+    </style>
+</head>
+<body class="text-slate-900 font-sans">
+
+    <!-- Animated Background Elements -->
+    <ul class="background">
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li>
+    </ul>
+
+    <!-- Emergency Top Bar -->
+    <div class="bg-slate-900 text-white text-center py-2.5 px-4 text-sm font-bold flex justify-center items-center gap-4 relative z-10">
+        <span class="flex items-center gap-2 text-red-500">
+            <i class=""></i>
+        </span>
+        <span class="hidden md:inline border-l border-slate-700 h-4 mx-2"></span>
+        <a href="tel:9786840731" class="hover:text-blue-400 transition underline"></a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass shadow-sm sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center text-slate-900">
+            <div class="flex items-center space-x-2">
+                <div class="bg-blue-600 p-2 rounded-lg text-white">
+                    <i class="fa-solid fa-faucet-drip"></i>
+                </div>
+                <h1 class="text-xl font-black uppercase tracking-tighter">Ryan Plumbing</h1>
+            </div>
+            <div class="hidden md:flex gap-6 font-bold text-sm uppercase tracking-widest">
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#location" class="hover:text-blue-600 transition">Our Area</a>
+            </div>
+            <a href="tel:9786840731" class="bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-blue-700 transition">Call</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[60vh] flex items-center pt-16 pb-24 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto w-full text-center relative z-10">
+            <div class="inline-flex items-center gap-2 bg-blue-100 border border-blue-200 px-4 py-2 rounded-full text-blue-700 text-sm font-bold mb-6">
+                <i class="fa-solid fa-star"></i> 4.5 Star Google Rated Plumber
+            </div>
+            <h2 class="text-5xl md:text-7xl font-black leading-tight tracking-tight mb-6">
+                Fast Repairs. <span class="text-blue-600">Local Heart.</span>
+            </h2>
+            <p class="text-xl text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Your Shirley plumbing expert. Honest pricing and professional service for every leak, clog, and installation.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="tel:9786840731" class="px-10 py-5 bg-blue-600 text-white font-black rounded-2xl shadow-xl hover:-translate-y-1 transition flex items-center gap-3">
+                    <i class="fa-solid fa-phone-volume"></i> (978) 684-0731
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-24 px-6 bg-white/80 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-10 rounded-[2rem] border border-gray-100 shadow-xl">
+                <i class="fa-solid fa-droplet text-4xl text-blue-500 mb-6"></i>
+                <h4 class="text-2xl font-bold mb-4">Leak Repair</h4>
+                <p class="text-slate-500 leading-relaxed">Fast detection and professional repair for faucets, pipes, and main lines.</p>
+            </div>
+            <div class="bg-white p-10 rounded-[2rem] border border-gray-100 shadow-xl">
+                <i class="fa-solid fa-temperature-arrow-up text-4xl text-blue-500 mb-6"></i>
+                <h4 class="text-2xl font-bold mb-4">Water Heaters</h4>
+                <p class="text-slate-500 leading-relaxed">Service for traditional and tankless heaters to keep your water hot.</p>
+            </div>
+            <div class="bg-white p-10 rounded-[2rem] border border-gray-100 shadow-xl">
+                <i class="fa-solid fa-toilet text-4xl text-blue-500 mb-6"></i>
+                <h4 class="text-2xl font-bold mb-4">Toilet Pro</h4>
+                <p class="text-slate-500 leading-relaxed">Expert installation and repair for all residential bathroom fixtures.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Maps Section -->
+    <section id="location" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto text-center mb-12">
+            <h3 class="text-4xl font-black mb-4 tracking-tight uppercase">Serving Shirley & Beyond</h3>
+            <p class="text-slate-600 font-medium">Quick response times for Shirley and more.</p>
+        </div>
+        <div class="max-w-5xl mx-auto rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white">
+            <!-- Google Maps Iframe -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11756.974950337894!2d-71.65682859183491!3d42.54415842845218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e3ea9f6580983d%3A0xc47e3a985e197ed2!2sShirley%2C%20MA!5e0!3m2!1sen!2sus!4v1715000000000!5m2!1sen!2sus" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Designer Credit -->
+    <footer class="py-12 bg-slate-900 text-center text-slate-500 relative z-10">
+        <div class="mb-6 flex justify-center gap-6 text-white font-bold">
+            <a href="tel:9786840731" class="hover:text-blue-400">CALL: (978) 684-0731</a>
+        </div>
+        <p class="mb-2 uppercase text-[10px] tracking-widest font-bold">© 2024 Ryan Plumbing Services Shirley MA</p>
+        <p class="text-xs">Website Built by <span class="text-blue-400 font-black underline">Archit Pathak</span> — Student Entrepreneur</p>
+    </footer>
+
+</body>
+</html>
